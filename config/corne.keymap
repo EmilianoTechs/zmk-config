@@ -10,6 +10,20 @@
 #include <dt-bindings/zmk/pointing.h>
 
 / {
+    combos {
+        compatible = "zmk,combos";
+
+        lsftag {
+            bindings = <&kp LSHFT>;
+            key-positions = <12 17>;
+        };
+
+        rshfth {
+            bindings = <&kp RSHFT>;
+            key-positions = <18 22>;
+        };
+    };
+
     keymap {
         compatible = "zmk,keymap";
 
