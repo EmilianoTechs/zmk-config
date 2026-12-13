@@ -36,10 +36,10 @@
             //                    | GUI | LWR | SPC |   | ENT | RSE  | ALT |
 
             bindings = <
-&kp ESC    &kp Q  &kp W  &kp E     &kp R      &kp T       &kp Y      &kp U      &kp I      &kp O    &kp P                      &kp BSPC
-&kp LCTRL  &kp A  &kp S  &kp D     &kp F      &kp G       &kp H      &kp J      &kp K      &kp L    &mt RIGHT_SHIFT SEMICOLON  &kp SQT
-&kp LSHFT  &kp Z  &kp X  &kp C     &kp V      &kp B       &kp N      &kp M      &kp COMMA  &kp DOT  &kp FSLH                   &kp RSHFT
-                         &kp LGUI  &lt 1 RET  &kp BSPC    &kp SPACE  &lt 2 TAB  &kp RALT
+&kp ESC    &kp Q             &kp W  &kp E     &kp R      &kp T       &kp Y      &kp U      &kp I      &kp O    &kp P                      &kp DEL
+&kp LCTRL  &mt LEFT_SHIFT A  &kp S  &kp D     &kp F      &kp G       &kp H      &kp J      &kp K      &kp L    &mt RIGHT_SHIFT SEMICOLON  &kp SQT
+&kp LSHFT  &kp Z             &kp X  &kp C     &kp V      &kp B       &kp N      &kp M      &kp COMMA  &kp DOT  &kp FSLH                   &kp RSHFT
+                                    &kp LGUI  &lt 1 RET  &kp BSPC    &kp SPACE  &lt 2 TAB  &kp RALT
             >;
         };
 
@@ -53,7 +53,7 @@
             bindings = <
 &kp TAB    &kp N1  &kp N2          &kp N3          &kp N4        &kp N5             &kp N6              &kp N7              &kp N8            &kp N9         &kp N0             &kp BSPC
 &trans     &trans  &msc SCRL_LEFT  &msc SCRL_DOWN  &msc SCRL_UP  &msc SCRL_RIGHT    &kp LEFT            &kp DOWN            &kp UP            &kp RIGHT      &kp C_VOLUME_DOWN  &kp C_VOLUME_UP
-&kp LSHFT  &mo 3   &trans          &trans          &trans        &trans             &kp LG(LEFT_ARROW)  &kp LG(DOWN_ARROW)  &kp LG(UP_ARROW)  &kp LG(RIGHT)  &trans             &trans
+&kp LSHFT  &mo 3   &kp HOME        &kp PAGE_DOWN   &kp PAGE_UP   &kp END            &kp LG(LEFT_ARROW)  &kp LG(DOWN_ARROW)  &kp LG(UP_ARROW)  &kp LG(RIGHT)  &trans             &trans
                                    &kp LGUI        &trans        &kp SPACE          &kp RET             &mo 3               &kp RALT
             >;
         };
